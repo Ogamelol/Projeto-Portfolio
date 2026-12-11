@@ -1,0 +1,13 @@
+Bom dia Débora! Mais uma volta do Gustavo revisador de código pois ele percebeu ali no final do trabalho no Teams: "obs: não esquecer o relatório de IA". Então ele vira aqui dar os pitacos.
+
+Muito bem, vamos começar comigo que fiz o jogo. Usei IA em umas coisas ali que eu não conhecia, tipo no início do código tem a const da música. Eu absolutamente não conhecia o "new Audio( )", culpa disso provavelmente sendo por que eu nunca coloquei música pelo JS, nem imaginava como eu faria. Eu acredito que seja o melhor jeito que eu já vi, e agora que fiz, vou levar o método ao meu site de treino. Infelizmente não tive tempo de adicionar os comentários que eu deixo no código comentando sobre a funcionalidade de cada coisa dessa vez, uma pena.
+
+Agora, ao Kauan, ele me disse que usava como guia, e pelo jeito que ele demorou pra carambra, eu acho muito acreditavel. Ele e eu ficamos trocando atualizações sobre o progresso de nossas partes no privado durante as últimas 3 madrugadas. Ele colocou uma espécie de barra de progresso que mudava de valor dependendo do quanto você avançava ela, eu nem sabia que dava para fazer isso!
+
+Guilherme -> Tenho absoluta certeza de que ele não usou, afinal ele odeia qualquer tipo de IA generativa com todo o coração.
+
+Grant -> Tenho certeza que não usou também, basta olhas o código dele e você percebe as particularidades que ele tem na escrita. Inclusive, estou muito feliz que ele de fato programou, eu ouvi dele mesmo que ele não tinha projeto nenhum dos últimos bimestres. Independente dos resultados que ele teve, eu estou feliz por ele fez nesse caso. 
+
+André -> Nem teria como exatamente, ele fez as sprites. inclusive, merece todas as palmas do mundo, ele trabalhou bem cedo e fez literalmente tudo com ótima antecedência. Eu pude montar os mapas muito mais cedo por conta dele ter feito os tiles com tanta antecedência, ele foi praticamente um anjo nesse trabalho!
+
+Isso resume todo mundo, I'm out for now, more next year, yeah?
