@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#2b1d14">
+  <title>Mapa</title>
+  <link rel="stylesheet" href="mapa.css">
+  <script src="mapa.js" defer></script>
+</head>
+<body>
+  <main class="jogo">
+  <canvas id="tela" width="640" height="480"></canvas>
+  <button class="botao" id="interagir" type="button" hidden>Interagir</button>
+  
+  <section id="livro" hidden>
+    <div class="livro-caixa">
+      <div id="livro-janela"><div id="livro-conteudo"></div></div>
+      <div class="livro-nav">
+        <button class="botao" id="pg-ant" type="button">◀</button>
+        <span id="pg-info">1/1</span>
+        <button class="botao" id="pg-prox" type="button">▶</button>
+        <button class="botao" id="fechar-livro" type="button">Fechar</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="fade ativo" id="fade"></div>
+</main>
+</body>
+</html>
